@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فواتير خبراء هونداي</string>
+    <string name="workshop_name_ar">خبراء هونداي وفورد</string>
+    <string name="workshop_name_en">HYUNDAI &amp; FORD EXPERTS</string>
+    <string name="workshop_tagline">لصيانة وفحص السيارات بأحدث الأجهزة الإلكترونية</string>
+    <string name="nav_archive">الأرشيف</string>
+    <string name="nav_catalog">الكتالوج</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_new_document">مستند جديد</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_preview_pdf">معاينة PDF</string>
+    <string name="action_share_pdf">مشاركة PDF</string>
+    <string name="action_print_pdf">طباعة</string>
+    <string name="cd_workshop_logo">شعار ورشة خبراء هونداي وفورد</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_add">إضافة</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_edit">تعديل</string>
+    <string name="cd_duplicate">تكرار</string>
+    <string name="cd_convert_to_invoice">تحويل إلى فاتورة</string>
+    <string name="cd_signature_pad">لوحة التوقيع الإلكتروني</string>
+</resources>

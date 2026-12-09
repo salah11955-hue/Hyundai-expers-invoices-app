@@ -1,0 +1,6 @@
+{
+  "name": "فواتير خبراء هونداي",
+  "description": "تطبيق أندرويد مستقل باللغة العربية لإنشاء وإدارة فواتير الصيانة والضرائب وعروض الأسعار وتصديرها بصيغة PDF لورشة خبراء هونداي وفورد لصيانة السيارات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
